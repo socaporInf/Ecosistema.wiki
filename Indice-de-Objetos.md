@@ -1,0 +1,26 @@
+#Ecosistema
+En este Documento estará el indice de objetos disponibles dentro de la libreria JS para construir y manipular el lado del cliente:
+
+## Constructor.js:
+
+en este archivo se encuentran los objetos que se utilizan dentro de la interfaz de usuario los cuales son:
+
+* Arquitecto(UI)
+* cabecera
+* menu
+* botonera
+* formulario
+* ventana
+* ventana modal
+* cuadro de carga
+* toast
+* campo de texto
+* combo box
+* radio
+* campo edicion
+* salto de linea
+
+## motorRegistros.js:
+
+* sesion
+* motor(torque)
