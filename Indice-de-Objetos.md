@@ -5,7 +5,7 @@ En este Documento estará el indice de objetos disponibles dentro de la libreria
 
 en este archivo se encuentran los objetos que se utilizan dentro de la interfaz de usuario los cuales son:
 
-* Arquitecto(UI)
+* [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
 * cabecera
 * menu
 * botonera
