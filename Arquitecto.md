@@ -6,7 +6,7 @@ este objeto se encarga de construir y almacenar todos los elementos que se utili
 Arquitecto: {
   elementos: array,
  
-    [configure()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#configure) 
+    configure()
     crearVentanaModal(data) 
     crearMensaje(mensaje) 
     agregarVentana(ventana,contenedor) 
@@ -22,7 +22,25 @@ Arquitecto: {
     buscarCuadroCarga(nombre) 
 }
 ```
+##Indice
+[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#Atributos)
+* [elementos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#elementos)
 
+[**Métodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#Metodos)
+* [configure](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#configure)
+* [crearVentanaModal](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearventanamodaldata)
+* [crearMensaje](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearmensajemensaje)
+* [agregarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarventanaventanacontenedor)
+* [buscarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarventananombre)
+* [quitarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#quitarventananombre)
+* [agregarCampos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarCamposcamposcontenedor)
+* [agregarCampo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcampocampocontenedor)
+* [agregarToasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregartoastsatributos)
+* [crearCuadroDeCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearcuadrodecargainfocontenedor)
+* [iniciarCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#iniciarcargainfocallback)
+* [agregarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcuadrocargacuadrocarga)
+* [removerCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#removercuadrocarganombre)
+* [buscarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarcuadrocarganombre)
 ##Atributos:
 ###elementos:
 este atributo es de tipo Array o arreglo, que guarda todos los elementos de la interfaz gráfica activos de momento
