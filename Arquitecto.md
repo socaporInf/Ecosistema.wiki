@@ -23,10 +23,10 @@ Arquitecto: {
 }
 ```
 ##Indice
-[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#Atributos)
+[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#atributos)
 * [elementos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#elementos)
 
-[**Métodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#Metodos)
+[**Métodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#metodos)
 * [configure](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#configure)
 * [crearVentanaModal](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearventanamodaldata)
 * [crearMensaje](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearmensajemensaje)
@@ -41,6 +41,7 @@ Arquitecto: {
 * [agregarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcuadrocargacuadrocarga)
 * [removerCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#removercuadrocarganombre)
 * [buscarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarcuadrocarganombre)
+
 ##Atributos:
 ###elementos:
 este atributo es de tipo Array o arreglo, que guarda todos los elementos de la interfaz gráfica activos de momento
