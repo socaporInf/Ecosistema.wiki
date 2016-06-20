@@ -6,7 +6,7 @@ este objeto se encarga de construir y almacenar todos los elementos que se utili
 Arquitecto: {
   elementos: array,
  
-    configure() 
+    [configure()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#configure) 
     crearVentanaModal(data) 
     crearMensaje(mensaje) 
     agregarVentana(ventana,contenedor) 
