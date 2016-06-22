@@ -1,6 +1,6 @@
 # Botonera
 este objeto es la encapsulacion de la botonera de la interfaz, ademas de todo el funcionamiento de la misma, este objeto posee la siguiente estructura:
-```javaescript
+```javascript
 Botonera(estructura): {
   Boton(tipo):{
     tipo: string,
@@ -26,7 +26,8 @@ Botonera(estructura): {
     getEstado()
 }
 ```
-como se puede observar en la estructura anterior el posee un objeto interno llamado **Boton** de los cuales exiten 3 tipos predeterminados con sus respectivos estilos para su uso que son:
+como se puede observar en la estructura anterior el posee un objeto interno llamado **Boton** de los cuales existen varios tipos predeterminados con sus respectivos estilos para su uso que son:
+
 * abrir
 * nuevo
 * guardar
@@ -34,4 +35,52 @@ como se puede observar en la estructura anterior el posee un objeto interno llam
 * redactar
 * modificar
 * eliminar
-de todos estos tipos es importante simpre colocar el tipo abrir que es la cara frontal de dicha botonera, si este boton la botonera no funcionara de forma correcta
+
+de todos estos tipos es importante simpre colocar el tipo abrir que es la cara frontal de dicha botonera, si este boton la botonera no funcionara de forma correcta.
+## Indice
+[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#Atributos) 
+* [estructura](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#estructura)
+* [estado](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#estado)
+* [nodo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#nodo)
+* [botones](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#botone)
+[**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#Metodos)
+* [construir()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#construir)
+* [inicializarBotones()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#inicializarBotones)
+* [agregarBotones(botones)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarBotonesbotones)
+* [agregarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarBotontipo)
+* [agregarEfectos()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarEfectos)
+* [buscarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#buscarBotontipo)
+* [listarBotones()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#listarBotones)
+* [quitarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#quitarBotontipo)
+* [getEstado()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#getEstado)
+## Atributos:
+# estructura
+Este atributo de tipo *Array* guarda la estructura que le fue pasada al objeto creador como parametro como por ejemplo:
+```javascript
+estructura = ['abrir','nuevo','buscar'];
+```
+# estado
+Atributo de tipo *String* con el estado actual de la botonera;
+# nodo
+nodo DOM de la botonera
+# botones
+Arreglo de los objetos **Boton** agregados a la botonera
+## Métodos
+# construir()
+Método que es invocado en la creacion del objeto, que se encarga de armar la estructura tanto lógica como física de dicha botonera
+# inicializarBotones()
+Agrega todos los botones que se encuentran en el arreglo *estructura* del objeto, se aconseja no utilizarlo luego de la creación del objeto, y si se quieren agregar botones usar la función [agregarBotones(botones)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarBotonesbotones)
+# agregarBotones(botones)
+Recibe un arreglo con los tipos de los botones a agregar y dichos botones serán agregados a la interfaz, si la botonera se encuentra activa dichos botones aparecerán en la interfaz uno por uno con su propia transición. 
+# agregarBoton(tipo)
+Agrega un **Boton** del tipo especificado a la botonera si dicha botonera esta activa el **Boton** aparecera con su transicion 
+# agregarEfectos()
+funcion que agrega el funcionamiento a la botonera
+# buscarBoton(tipo)
+Busca y retorna un **Boton** del tipo especificado
+# listarBotones()
+Muestra por consola una lista con los botones agregados
+# quitarBoton(tipo)
+Elimina el **Boton** del tipo especificado de la interfaz y del arreglo interno de Botones
+# getEstado()
+retorna el estado actual de la botonera
