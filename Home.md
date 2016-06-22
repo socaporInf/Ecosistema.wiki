@@ -8,7 +8,7 @@ en este archivo se encuentran los objetos que se utilizan dentro de la interfaz 
 * [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
 * [cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
 * menu
-* botonera
+* [botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
 * formulario
 * ventana
 * ventana modal
