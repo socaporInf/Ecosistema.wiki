@@ -38,22 +38,23 @@ como se puede observar en la estructura anterior el posee un objeto interno llam
 
 de todos estos tipos es importante simpre colocar el tipo abrir que es la cara frontal de dicha botonera, si este boton la botonera no funcionara de forma correcta.
 ## Indice
-[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#Atributos) 
+[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#atributos) 
 * [estructura](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#estructura)
 * [estado](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#estado)
 * [nodo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#nodo)
-* [botones](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#botone)
+* [botones](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#botones)
 
-[**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#Metodos)
+[**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#metodos)
 * [construir()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#construir)
-* [inicializarBotones()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#inicializarBotones)
-* [agregarBotones(botones)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarBotonesbotones)
-* [agregarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarBotontipo)
-* [agregarEfectos()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarEfectos)
-* [buscarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#buscarBotontipo)
-* [listarBotones()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#listarBotones)
-* [quitarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#quitarBotontipo)
-* [getEstado()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#getEstado)
+* [inicializarBotones()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#inicializarbotones)
+* [agregarBotones(botones)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarbotonesbotones)
+* [agregarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarbotontipo)
+* [agregarEfectos()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarefectos)
+* [buscarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#buscarbotontipo)
+* [listarBotones()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#listarbotones)
+* [quitarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#quitarbotontipo)
+* [getEstado()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#getestado)
+
 ## Atributos:
 ### estructura
 Este atributo de tipo *Array* guarda la estructura que le fue pasada al objeto creador como parametro como por ejemplo:
