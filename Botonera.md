@@ -55,33 +55,45 @@ de todos estos tipos es importante simpre colocar el tipo abrir que es la cara f
 * [quitarBoton(tipo)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#quitarBotontipo)
 * [getEstado()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#getEstado)
 ## Atributos:
-# estructura
+### estructura
 Este atributo de tipo *Array* guarda la estructura que le fue pasada al objeto creador como parametro como por ejemplo:
 ```javascript
 estructura = ['abrir','nuevo','buscar'];
 ```
-# estado
+### estado
 Atributo de tipo *String* con el estado actual de la botonera;
 # nodo
 nodo DOM de la botonera
-# botones
+### botones
 Arreglo de los objetos **Boton** agregados a la botonera
 ## Métodos
-# construir()
+### construir()
 Método que es invocado en la creacion del objeto, que se encarga de armar la estructura tanto lógica como física de dicha botonera
-# inicializarBotones()
+### inicializarBotones()
 Agrega todos los botones que se encuentran en el arreglo *estructura* del objeto, se aconseja no utilizarlo luego de la creación del objeto, y si se quieren agregar botones usar la función [agregarBotones(botones)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarBotonesbotones)
-# agregarBotones(botones)
-Recibe un arreglo con los tipos de los botones a agregar y dichos botones serán agregados a la interfaz, si la botonera se encuentra activa dichos botones aparecerán en la interfaz uno por uno con su propia transición. 
-# agregarBoton(tipo)
-Agrega un **Boton** del tipo especificado a la botonera si dicha botonera esta activa el **Boton** aparecera con su transicion 
-# agregarEfectos()
+### agregarBotones(botones)
+Recibe un arreglo con los tipos de los botones a agregar y dichos botones serán agregados a la interfaz, si la botonera se encuentra activa dichos botones aparecerán en la interfaz uno por uno con su propia transición. Ejemplo:
+```javascript
+botonera.agregarBotones(['redacta','guarda']);
+``` 
+### agregarBoton(tipo)
+Agrega un **Boton** del tipo especificado a la botonera si dicha botonera esta activa el **Boton** aparecera con su transición. Ejemplo:
+```javascript
+botonera.agregarBoton('guardar');
+```  
+### agregarEfectos()
 funcion que agrega el funcionamiento a la botonera
-# buscarBoton(tipo)
-Busca y retorna un **Boton** del tipo especificado
-# listarBotones()
+### buscarBoton(tipo)
+Busca y retorna un **Boton** del tipo especificado. ejemplo
+```javascript
+var botonNuevo = botonera.buscarBoton('nuevo');
+``` 
+### listarBotones()
 Muestra por consola una lista con los botones agregados
-# quitarBoton(tipo)
+### quitarBoton(tipo)
 Elimina el **Boton** del tipo especificado de la interfaz y del arreglo interno de Botones
-# getEstado()
+```javascript
+botonera.quitarBoton('guardar');
+``` 
+### getEstado()
 retorna el estado actual de la botonera
