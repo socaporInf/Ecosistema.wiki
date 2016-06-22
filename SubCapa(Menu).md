@@ -60,4 +60,4 @@ atributo de tipo *Array* con los objetos **SubCapa** hijos de esta
 ### agregarElemento(contenido,enlace,selecionado)
 permite agregar un objeto elemento a la interfaz de dicha capa
 ### buscarElemento(código)
-retorna el **Elemento** que coincida con código pasado como parametro, en caso contrario retorna ```javascript false```
+retorna el **Elemento** que coincida con código pasado como parametro, en caso contrario retorna ```false```
