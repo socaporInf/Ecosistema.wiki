@@ -14,15 +14,15 @@ Elemento(data):{
     }
 ```
 ##Indice
-[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#Atributos) 
+[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#atributos) 
 * [codigo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#codigo)
 * [estado](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#estado)
 * [contenido](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#contenido)
 * [nodo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#nodo)
 * [enlace](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#enlace)
 
-[**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#Metodos)
-* [construirNodo()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#construirNodo)
+[**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#metodos)
+* [construirNodo()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#construirnodo)
 
 ## Atributos
 ### codigo
