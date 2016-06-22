@@ -14,15 +14,15 @@ Elemento(data):{
     }
 ```
 ##Indice
-[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#Atributos) 
-* [codigo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#codigo)
-* [estado](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#estado)
-* [contenido](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#contenido)
-* [nodo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#nodo)
-* [enlace](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#enlace)
+[**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#Atributos) 
+* [codigo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#codigo)
+* [estado](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#estado)
+* [contenido](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#contenido)
+* [nodo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#nodo)
+* [enlace](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#enlace)
 
-[**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#Metodos)
-* [construirNodo()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#construirNodo)
+[**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#Metodos)
+* [construirNodo()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa)#construirNodo)
 
 ## Atributos
 ### codigo
