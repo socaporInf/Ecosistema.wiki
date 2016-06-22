@@ -43,6 +43,7 @@ de todos estos tipos es importante simpre colocar el tipo abrir que es la cara f
 * [estado](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#estado)
 * [nodo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#nodo)
 * [botones](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#botone)
+
 [**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#Metodos)
 * [construir()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#construir)
 * [inicializarBotones()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#inicializarBotones)
