@@ -49,12 +49,10 @@ Menu : {
 [**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#atributos) 
 * [estado](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#estado)
 * [capaActiva](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#capaActiva)
-* [partes](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#partes)
 * [nodo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#nodo)
 * [intervaloCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#intervaloCarga)
 
 [**Metodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#metodos)
-* [construirNodo()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#construirnodo)
 * [construir()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#construir)
 * [abrirMenu()](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#abrirMenu)
 * [activarCapa(capa)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu#activarcapacapa)
@@ -67,18 +65,28 @@ Menu : {
 
 ## Atributos
 ### estado
+*String* con el estado actual del objeto.
 ### capaActiva
-### partes
+guarda un Objeto de tipo **Subcapa** que es la se encuentra activa en este momento.
 ### nodo
+nodo **DOM** del Objeto
 ### intervaloCarga
+ID del intercalo de carga del menu. solo para funcionamieto interno
 ## Metodos
-### construirNodo()
 ### construir()
+función que encarga de la construcción completa del **Menu**
 ### abrirMenu()
+muestra u oculta el **Menu** en la interfaz
 ### activarCapa(capa)
+activa la **SubCapa** enviada como parametro, es decir la vuelve visible, pero no esconde la que estaba activa antes de ella.
 ### getEstado()
 ### avanzar(nodo)
+función que utiliza el enlace del nodo recibido para mover una capa hacia *adelante* en el **Menu**
 ### regresar()
+función que mueve una capa hacia *atras* en el **Menu**.
 ### cambiarTitulo(texto)
+Cambia el titulo del menu por el pasado como parametro
 ### activarSelecionado(capa)
+activa la capa del elemento seleccionado
 ### buscarRuta(capa)
+busca la ruta desde la raiz hasta la **SubCapa** pasada como parametro
