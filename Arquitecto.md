@@ -53,7 +53,8 @@ aquí un ejemplo del objetos de creación:
 ```javascript
 {
     formulario:{
-       entidad: torque.entidadActiva
+       entidad: torque.entidadActiva,
+       usoConstructor: true
     }, 
     botonera:{
        botones:['buscar','nuevo','abrir']
@@ -138,6 +139,9 @@ permite agregar un arreglo(campos) de valores a un nodo DOM(contenedor) con la s
 **NOTA:** son considerados campos los objetos [radio], [comboBox], [campoDeTexto], [campoEdicion] y [saltoDeLinea]
 ###agregarCampo(campo,contenedor)
 presenta el mismo funcionamiento que la función anterior solo que en vez de recibir un arreglo solo recibe un objeto
+###asignarValores(registro,contenedor)
+permite asignar los valores del Objeto(registro) a los CampoEdicion que conformen a otro Objeto(contenedor) que los tenga
+guardados en un arreglo llamados campos, por ejemplo: `contenedor.campos`
 ###agregarToasts(atributos)
 agrega un mensaje sencillo para mostrar solo poca información sin un titulo ni un cuerpo, sin utilizar el objeto **modalWindow**, y el objeto creador posee la siguiente estructura:
 ```javascript
@@ -166,3 +170,7 @@ simplemente agrega el objeto **cuadroDeCarga** pasado como parametro al arreglo 
 simplemente remueve el objeto **cuadroDeCarga** pasado como parametro al arreglo `elementos.cuadroCarga`, mas no lo remueve en la interfaz 
 ###buscarCuadroCarga(nombre)
 busca y retorna un objeto **cuadroDeCarga** del arreglo `elementos.cuadroCarga` con el *nombre* pasado como paramentro
+###agregarConstructor(objetoConstructor)
+agrega el **Objeto(objetoConstructor)** al arreglo ``this.elementos.constructores` para su utilizacion
+###buscarConstructor(nombre)
+retorna el constructor con el nombre(nombre) pasado como parametro para su utilizacion 
