@@ -35,13 +35,15 @@ Arquitecto: {
 * [quitarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#quitarventananombre)
 * [agregarCampos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarCamposcamposcontenedor)
 * [agregarCampo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcampocampocontenedor)
+* [asignarValores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#asignarvaloresregistrocontenedor)
 * [agregarToasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregartoastsatributos)
 * [crearCuadroDeCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearcuadrodecargainfocontenedor)
 * [iniciarCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#iniciarcargainfocallback)
 * [agregarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcuadrocargacuadrocarga)
 * [removerCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#removercuadrocarganombre)
 * [buscarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarcuadrocarganombre)
-
+* [agregarConstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarconstructorobjetoconstructor)
+* [buscarconstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarconstructornombre)
 ##Atributos:
 ###elementos:
 este atributo es de tipo Array o arreglo, que guarda todos los elementos de la interfaz gráfica activos de momento
