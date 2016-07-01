@@ -3,7 +3,34 @@ Un maestro es un archivo que permite la *inclusión*,*modificación* y *eliminac
 con la utilización de esta librería, la construcción de maestros es bastante sencilla, solo consta de 2 archivos básicos para su construcción, Un archivo **HTML** y **JAVASCRIPT**.
 
 ## JAVASCRIPT
-el archivo javascript guarda el **Objeto** constructor usado por la librería para construir dicho formulario, este objeto esta descrito en el [Manual para el uso de constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/) de forma mas detallada.
+el archivo javascript guarda el **Objeto** constructor usado por la librería para construir dicho formulario, este objeto esta descrito en el [Manual para el uso de constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/uso-de-constructores) de forma mas detallada.
+```javascript
+entidad = {
+  nombre:'entidad',
+  nuevo:{
+    titulo: 'Entidad',
+    altura: 400,
+    campos:[
+      {
+        tipo : 'campoDeTexto',
+        parametros : {requerido:true,titulo:'Titulo',nombre:'titulo',tipo:'simple',eslabon:'simple',usaToolTip:true}
+      },{
+        tipo : 'campoDeTexto',
+        parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area',eslabon:'area',usaToolTip:true}
+      }
+    ]
+  },
+  modificar:{
+    altura: 300,
+    campos: [
+      {
+        tipo : 'campoEdicion',
+        parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area'}
+      }
+    ]
+  }
+};
+```
 
 ## HTML
 este archivo es el esqueleto del formulario, donde se construirá todo y se añadiran las dependencias necesarias para el correcto uso de la libreria.
