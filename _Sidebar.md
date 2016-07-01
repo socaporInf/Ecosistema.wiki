@@ -7,4 +7,4 @@
 * [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
 * [Salto de Linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
 
-[Manual para el uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Home)
+[Manual para el uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Manual-para-el-Uso-de-constructores)
