@@ -5,7 +5,7 @@
 
 ### BackEnd
 
-## [Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Home)
+## [Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Indice-de-objetos)
 * [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
 * [Cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
 * [Menu](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu)
