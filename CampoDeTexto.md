@@ -30,7 +30,7 @@ retorna el valor actual del campo
 ###captarNombre()
 retorna el nombre o name del campo
 ###captarTipo() 
-retorna el tipo de **campoDeTexto** del objeto, ya sea ```css input[type='text']```, `input[type='password']` o `textarea`
+retorna el tipo de **campoDeTexto** del objeto, ya sea ```input[type='text']```, `input[type='password']` o `textarea`
 ###captarRequerido()
 retorna si el campo es requerido o no en el formulario. esta función facilita mucho la validación de los formularios con estos campos.
 ###ObjetoConstructor
@@ -56,10 +56,12 @@ tiene 3 valores:
 * simple: para que use un input[type='text']; 
 * area: es un campo ligeramente mas alto, un textarea; 
 * password: campo para contraseñas, un input[type='password']
+
 ###eslabon
 es el ancho que ocupa el campo en el formulario.
 este posee 2 valores:
 * simple: ocupa una tercera parte del ancho del formulario
 * area: ocupa todo el ancho del formulario
+
 ###usaToolTip
 booleano que si esta en `true` muestra el tooltip y en caso contrario no lo muestra 
