@@ -1,6 +1,6 @@
 # Uso de constructores
 ## ¿Que es un Constructor?
-un constructor es un **Objeto** de javascript creado usando la notación literal de objetos, el cual tiene la función de guardar todos los elementos que se van a necesitar a la hora de crear un formulario para un **entidad** en especifico
+un constructor es un **Objeto** de javascript creado usando la notación literal de objetos, el cual tiene la función de guardar todos los elementos que se van a necesitar a la hora de crear un formulario para una **entidad** en especifico
 ## Anatomía de un Constructor
 Un constructor puede poseer todos los atributos que considere necesario el programador, pero respetando la estructura básica que vamos a estudiar a continuación:
 ```javascript
