@@ -44,6 +44,7 @@ Arquitecto: {
 * [buscarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarcuadrocarganombre)
 * [agregarConstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarconstructorobjetoconstructor)
 * [buscarconstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarconstructornombre)
+
 ##Atributos:
 ###elementos:
 este atributo es de tipo Array o arreglo, que guarda todos los elementos de la interfaz gráfica activos de momento
