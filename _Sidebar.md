@@ -6,3 +6,5 @@
     * [Elemento](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa))
 * [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
 * [Salto de Linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
+
+[Manual para el uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Home)
