@@ -82,3 +82,72 @@ este archivo es el esqueleto del formulario, donde se construirá todo y se aña
 </html>
 
 ```
+en el espacio del **HEAD** se agregan las dependencias de estilos para la correcta visualización de la interfaz
+```javascript
+<head>
+	<title></title>
+	<meta charset="UTF-8">
+	<link href='https://fonts.googleapis.com/css?family=Open+Sans|Oswald' rel='stylesheet' type='text/css'>
+	<link rel="stylesheet" type="text/css" href="css/cuerpo.css">
+	<link rel="stylesheet" type="text/css" href="css/menu.css">
+	<link rel="stylesheet" type="text/css" href="css/formulario.css">
+</head>
+```
+
+Luego en el **BODY** debe de existir un contenedor para interfaz con lo cual agregamos una marca *div* con el atributo contenedor
+```javascript
+<body>
+	<div contenedor></div>
+</body>
+```
+Este contenedor es donde la librería armara toda la interfaz.
+
+Continuamos agregando la librería y todas las dependencias necesarias para el arranque del maestro.
+```javascript
+<!-- scripts que construyen la interfaz y su funcionamiento -->
+<script type="text/javascript" src='js/motorRegistros.js'></script>
+<script type="text/javascript" src='js/constructor.js'></script>
+```
+El archivo `motorRegistros.js` guarda todo el funcionamiento de la conexión entre el cliente y el servidor y el archivo `constructor.js` es donde esta la librería de la interfaz.
+
+Avanzando con el maestro y luego de tener la libreria agregada, pasamos a incluir el **Objeto Constructor** creado anteriormente a la vista.
+```javascript
+<!-- script con el constructor del formulario-->
+<script type="text/javascript" src='js/entidad.js'></script>
+```
+
+Ya con esto culminado estamos listo para la Inicializacion del maestro, es decir listo para darle las primeras ordenes a la librería.
+Las primeras 2 ordenes es la instanciasion de los Objetos **sesion** y **torque**. El objeto **Sesion** se encarga de todos los metodos correspondientes a la sesion de usuario, es decir de parte de la seguridad del sistema y el objeto **torque** es que se utiliza cuando se va a realizar cualquier comunicacion entre **Cliente** y **Servidor**.
+```javascript
+//arranca la sesion
+var sesion = new Sesion();
+
+//arranca el motor de registros que se comunica con BD
+var torque = new Motor('entidad'); //el nombre de la entidad con el fin de hacer las busquedas
+```
+
+Llego el momento de Inicializar la interfaz, luego de culminado este paso la interfaz se construira por completo si realizamos de manera correcta los pasos anteriores.
+los pasos a realizar son 3:
+
+1- instancio el objeto arquitecto en la variable UI
+2- agrego el constructor creado en el archivo **javascript**
+3- lo configuro pasandole los valores predeterminados de construccion
+```javascript
+//Inicialiazion de UI(Interfaz De Usuario)
+var UI = new Arquitecto(); //el objeto con el cual se interactua con la interfaz de usuario
+UI.agregarConstructor(entidad); //el nombre de la variable que guarda el objetoConstructor en el entidad.js
+UI.configure({
+	formulario:{
+		entidad: torque.entidadActiva,
+		usoConstructor: true
+	},
+	botonera:{
+		botones:['buscar','nuevo','abrir']
+	}
+});
+```
+
+Para finalizar le decimos al objeto **sesion** que nos obtenga los valores de la sesión activa, si no existe alguna, dicho objeto lo redirecciona a la parte exterior del sistema
+```javascript
+sesion.obtenerSesion(); //obtengo la sesion de usuario actual
+```
