@@ -13,3 +13,4 @@ Manuales
 * [ComboBox](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoBox)
 * [Campo De Texto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoDeTexto)
 * [Salto de Linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
+* [Toasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Toasts)
