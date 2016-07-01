@@ -1,3 +1,7 @@
+Manuales
+* [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Construcci%C3%B3n-de-Maestros)
+* [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)
+
 [Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Home)
 * [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
 * [Cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
@@ -6,7 +10,3 @@
     * [Elemento](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa))
 * [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
 * [Salto de Linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
-
-Manuales
-* [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Construcci%C3%B3n-de-Maestros)
-* [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)
