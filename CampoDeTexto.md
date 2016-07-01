@@ -33,7 +33,7 @@ retorna el nombre o name del campo
 retorna el tipo de **campoDeTexto** del objeto, ya sea ```input[type='text']```, `input[type='password']` o `textarea`
 ###captarRequerido()
 retorna si el campo es requerido o no en el formulario. esta función facilita mucho la validación de los formularios con estos campos.
-###ObjetoConstructor
+##ObjetoConstructor
 el objeto constructor de este campo posee la siguiente estructura:
 ```javascript
 {
