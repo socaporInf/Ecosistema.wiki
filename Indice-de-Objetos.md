@@ -16,8 +16,8 @@ en este archivo se encuentran los objetos que se utilizan dentro de la interfaz 
 * ventana modal
 * cuadro de carga
 * toast
-* campo de texto
-* combo box
+* [Campo de Texto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoDeTexto)
+* [ComboBox](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/ComboBox)
 * radio
 * campo edicion
 * [salto de linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
