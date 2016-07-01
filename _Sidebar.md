@@ -1,4 +1,4 @@
-[indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Home)
+[Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Home)
 * [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
 * [Cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
 * [Menu](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu)
@@ -7,4 +7,5 @@
 * [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
 * [Salto de Linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
 
-[Manual para el uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Manual-para-el-Uso-de-constructores)
+Manuales
+* [Manual para el uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Manual-para-el-Uso-de-constructores)
