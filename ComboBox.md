@@ -56,7 +56,7 @@ el objeto constructor de este campo posee la siguiente estructura:
 el nombre del campo en general
 ###titulo:
 el texto que se mostrara en la interfaz de usuario
-##requerido:
+###requerido:
 si el campo es requerido o no
 ###eslabon
 es el ancho que ocupa el campo en el formulario.
