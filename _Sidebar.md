@@ -8,5 +8,5 @@
 * [Salto de Linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
 
 Manuales
-* [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/construccion-de-maestros)
+* [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Construcci%C3%B3n-de-Maestros)
 * [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)
