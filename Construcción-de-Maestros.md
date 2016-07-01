@@ -34,7 +34,7 @@ entidad = {
 
 ## HTML
 este archivo es el esqueleto del formulario, donde se construirá todo y se añadiran las dependencias necesarias para el correcto uso de la libreria.
-```javascript
+```HTML
 <!DOCTYPE html>
 <html>
 <head>
@@ -83,7 +83,7 @@ este archivo es el esqueleto del formulario, donde se construirá todo y se aña
 
 ```
 en el espacio del **HEAD** se agregan las dependencias de estilos para la correcta visualización de la interfaz
-```javascript
+```HTML
 <head>
 	<title></title>
 	<meta charset="UTF-8">
@@ -95,7 +95,7 @@ en el espacio del **HEAD** se agregan las dependencias de estilos para la correc
 ```
 
 Luego en el **BODY** debe de existir un contenedor para interfaz,para lo cual agregamos una marca *DIV* con el atributo contenedor
-```javascript
+```HTML
 <body>
 	<div contenedor></div>
 </body>
@@ -103,7 +103,7 @@ Luego en el **BODY** debe de existir un contenedor para interfaz,para lo cual ag
 Este contenedor es donde la librería armara toda la interfaz.
 
 Continuamos agregando la librería y todas las dependencias necesarias para el arranque del maestro.
-```javascript
+```HTML
 <!-- scripts que construyen la interfaz y su funcionamiento -->
 <script type="text/javascript" src='js/motorRegistros.js'></script>
 <script type="text/javascript" src='js/constructor.js'></script>
@@ -111,7 +111,7 @@ Continuamos agregando la librería y todas las dependencias necesarias para el a
 El archivo `motorRegistros.js` guarda todo el funcionamiento de la conexión entre el cliente y el servidor y el archivo `constructor.js` es donde esta la librería de la interfaz.
 
 Avanzando con el maestro y luego de tener la libreria agregada, pasamos a incluir el **Objeto Constructor** creado anteriormente a la vista.
-```javascript
+```HTML
 <!-- script con el constructor del formulario-->
 <script type="text/javascript" src='js/entidad.js'></script>
 ```
