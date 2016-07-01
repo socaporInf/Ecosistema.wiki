@@ -30,7 +30,7 @@ funcion encargada de armar el nodo **DOM** y colocarlo en la interfaz
 agrega las opciones que forman parte del **objetoConstructor** en el atributo opciones
 ###agregarOpcion(opcion)
 agrega la opcion pasada como parámetro a la interfaz. las opciones deben tener la siguiente estructura:
-```json
+```javascript
 {nombre:'texto que se muestra',codigo:'valor del campo'}
 ```
 ###captarValor()
@@ -65,4 +65,4 @@ este posee 2 valores:
 * area: ocupa todo el ancho del formulario
 
 ###opciones:
-arreglo que guarda las opciones que se crearan al construir el objeto, las opciones deben poseer la estructura expuesta en el punto [agregarOpcion(opcion)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/ComboBox#agregarOpcionopcion)
+arreglo que guarda las opciones que se crearan al construir el objeto, las opciones deben poseer la estructura expuesta en el punto [agregarOpcion(opcion)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/ComboBox#agregaropcionopcion)
