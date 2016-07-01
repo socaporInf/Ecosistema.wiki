@@ -94,7 +94,7 @@ en el espacio del **HEAD** se agregan las dependencias de estilos para la correc
 </head>
 ```
 
-Luego en el **BODY** debe de existir un contenedor para interfaz con lo cual agregamos una marca *div* con el atributo contenedor
+Luego en el **BODY** debe de existir un contenedor para interfaz,para lo cual agregamos una marca *DIV* con el atributo contenedor
 ```javascript
 <body>
 	<div contenedor></div>
