@@ -69,9 +69,9 @@ ejemplo:
 posee una estructura muy similar al **Objeto** nuevo solo que los campos que las conforman son solo de tipo **CampoEdicion**.
 sus atributos son:
 
-##altura: 
+###altura: 
 la altura en caracteres numéricos que sera convertido en pixels para la altura de dicho formulario.
-##campos: 
+###campos: 
 un **Arreglo** con *Objetos* constructores de campos a mostrar en la interfaz, pero solo utilizar **CampoEdicion**.
 
 un ejemplo de *Objeto constructor* de campos es el siguiente:
