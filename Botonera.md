@@ -19,7 +19,7 @@ Botonera(estructura): {
     construir()
     inicializarBotones()
     agregarBotones(botones)
-    agregarBoton(tipo)
+    agregarBoton(objCons)
     agregarEfectos()
     buscarBoton(tipo)
     listarBotones()
