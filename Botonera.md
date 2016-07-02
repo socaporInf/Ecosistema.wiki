@@ -121,7 +121,7 @@ botonera.quitarBoton(['guardar']);
 Recibe un *Objeto* con 2 arreglos, agregar y quitar; en cada uno de ellos van los botones que se van a agregar o a quitar,
 de modo que esta funcion se encarga que ellos salgan y entren de la interfaz de la manera correcta. 
 ```javascript
-botonera.quitarBotones({
+botonera.gestionarBotones({
    quitar:[
       'eliminar',
       {
