@@ -75,7 +75,7 @@ Arreglo de los objetos **Boton** agregados a la botonera
 ### construir()
 Método que es invocado en la creacion del objeto, que se encarga de armar la estructura tanto lógica como física de dicha botonera
 ### inicializarBotones()
-Agrega todos los botones que se encuentran en el arreglo *estructura* del objeto, se aconseja no utilizarlo luego de la creación del objeto, y si se quieren agregar botones usar la función [agregarBotones(botones)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarBotonesbotones) 
+Agrega todos los botones que se encuentran en el arreglo *estructura* del objeto, se aconseja no utilizarlo luego de la creación del objeto, y si se quieren agregar botones usar la función [agregarBotones(botones)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera#agregarbotonesbotones) 
 ### agregarEfectos()
 funcion que agrega el funcionamiento a la botonera
 ### buscarBoton(tipo)
