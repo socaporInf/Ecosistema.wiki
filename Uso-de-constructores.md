@@ -26,6 +26,12 @@ entidad = {
         tipo : 'campoEdicion',
         parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area'}
       }
+    ],
+    botones: [
+       {
+         tipo:'detalle',
+         click: function(boton){console.log(boton)}
+       }
     ]
   }
 };
@@ -60,5 +66,14 @@ un ejemplo de *Objeto constructor* de campos es el siguiente:
 {
   tipo : 'campoEdicion',
   parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area'}
+}
+```
+* botones: un arreglo con los **Objeto Constructor** de los **Boton** que quieren que aparescan al momento de modificar un registro
+
+ejemplo:
+```javascript
+{
+   tipo:'detalle',
+   click: function(boton){console.log(boton)}
 }
 ```
