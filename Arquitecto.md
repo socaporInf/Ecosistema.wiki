@@ -14,7 +14,8 @@ Arquitecto: {
     quitarVentana(nombre)
     agregarCampos(campos,contenedor)
     agregarCampo(campo,contenedor)
-    asignarValores(registro,contenedor) 
+    asignarValores(registro,contenedor)
+    modificar(contenedor) 
     agregarToasts(atributos) 
     crearCuadroDeCarga(info,contenedor)
     iniciarCarga(info,callback) 
@@ -37,6 +38,7 @@ Arquitecto: {
 * [agregarCampos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarCamposcamposcontenedor)
 * [agregarCampo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcampocampocontenedor)
 * [asignarValores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#asignarvaloresregistrocontenedor)
+* [modificar](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#modificarcontenedor)
 * [agregarToasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregartoastsatributos)
 * [crearCuadroDeCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearcuadrodecargainfocontenedor)
 * [iniciarCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#iniciarcargainfocallback)
@@ -144,8 +146,9 @@ permite agregar un arreglo(campos) de valores a un nodo DOM(contenedor) con la s
 ###agregarCampo(campo,contenedor)
 presenta el mismo funcionamiento que la función anterior solo que en vez de recibir un arreglo solo recibe un objeto
 ###asignarValores(registro,contenedor)
-permite asignar los valores del Objeto(registro) a los CampoEdicion que conformen a otro Objeto(contenedor) que los tenga
-guardados en un arreglo llamados campos, por ejemplo: `contenedor.campos`
+permite asignar los valores del Objeto(registro) a los **CampoEdicion** que conformen a otro Objeto(contenedor) que los tenga guardados en un arreglo llamados campos, por ejemplo: `contenedor.campos`
+###modificar(contenedor)
+permite activar y desactivar el estado 'edicion' de los **CampoEdicion** que conformen a un Objeto(contenedor) que los tenga guardados en un arreglo llamados campos, por ejemplo: `contenedor.campos`
 ###agregarToasts(atributos)
 agrega un mensaje sencillo para mostrar solo poca información sin un titulo ni un cuerpo, sin utilizar el objeto **modalWindow**, y el objeto creador posee la siguiente estructura:
 ```javascript
