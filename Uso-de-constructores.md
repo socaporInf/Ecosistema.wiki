@@ -5,6 +5,7 @@ Un constructor puede poseer todos los atributos que considere necesario el progr
 ```javascript
 entidad = {
   nombre:'entidad',
+  campo_nombre: 'titulo',
   nuevo:{
     titulo: 'Entidad',
     altura: 400,
@@ -38,6 +39,9 @@ entidad = {
 ## nombre
 en este atributo se guarda el nombre de la entidad, este campo es muy importante debido a que es el nombre que se utilizara en las peticiones al servidor.
 `nombre:'entidad'`
+## campo_nombre
+en este atributo se usa cuando la entidad no tiene un campo **nombre**, y se quiere mostrar ese campo en las listas, como por ejemplo un maestro que el campo que quiera mostrar en la lista sea el campo titulo, en este espacio se especifica el nombre de ese campo, en este caso que estamos estudiando seria **titulo**, y la propiedad se colocaría de esta forma:
+`campo_nombre:'titulo'`
 ## nuevo
 este atributo es otro **Objeto** que me guardara los elementos necesarios para crear un formulario para ingresar un registro nuevo de dicha entidad.
 este Objeto posee tres atributos:
