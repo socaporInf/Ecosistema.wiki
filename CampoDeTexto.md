@@ -50,7 +50,8 @@ este valor facilita las validaciones de los formularios con la utilización del 
 ###titulo
 texto que se muestra en la interfaz de usuario
 ###nombre
-name del campo 
+name del campo, el cual es usado en la clase para guardar los datos del campo dentro de la base de datos.
+si este parametro no es colocado, la informacio llenada no saldra del cliente.
 ###tipo
 tiene 3 valores: 
 * simple: para que use un input[type='text']; 
