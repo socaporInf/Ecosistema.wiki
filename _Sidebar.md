@@ -4,6 +4,7 @@ Manuales
   * [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)
 
 [Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Indice-de-objetos)
+
 Objetos Interfaz:
 * [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
 * [Cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
@@ -18,4 +19,4 @@ Objetos Interfaz:
 
 Objetos Conexión Cliente/Servidor:
 * [Motor(torque)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Motor(torque)) 
-* [Sesion](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sesion) 
+* [Sesión](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sesión) 
