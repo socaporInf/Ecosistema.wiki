@@ -5,6 +5,10 @@
 
 ##[Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Indice-de-objetos)
 
+**Objetos Conexión Cliente/Servidor:**
+* [Motor(torque)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Motor(torque)) 
+* [Sesión](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sesión) 
+
 **Objetos Interfaz:**
 * [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
 * [Cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
@@ -16,7 +20,3 @@
 * [Campo De Texto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoDeTexto)
 * [Salto de Linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
 * [Toasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Toasts)
-
-**Objetos Conexión Cliente/Servidor:**
-* [Motor(torque)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Motor(torque)) 
-* [Sesión](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sesión) 
