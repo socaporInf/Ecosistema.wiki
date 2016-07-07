@@ -24,5 +24,5 @@ en este archivo se encuentran los objetos que se utilizan dentro de la interfaz 
 
 ## motorRegistros.js:
 
-* sesion
-* motor(torque)
+* [Motor(torque)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Motor(torque)) 
+* [Sesión](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sesión) 
