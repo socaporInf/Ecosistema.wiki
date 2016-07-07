@@ -1,18 +1,21 @@
-## Manuales
-### FrontEnd
-* [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Construcci%C3%B3n-de-Maestros)
-* [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)
+#Manuales
+##FrontEnd:
+  * [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Construcci%C3%B3n-de-Maestros)
+  * [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)
 
-### BackEnd
+#[Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Indice-de-objetos)
+##Objetos Conexión Cliente/Servidor:
+* [Motor(torque)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Motor(torque)) 
+* [Sesión](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sesión) 
 
-## [Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Indice-de-objetos)
+##Objetos Interfaz:
 * [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
 * [Cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
 * [Menu](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu)
   * [SubCapa](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/SubCapa(Menu))
     * [Elemento](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa))
 * [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
-* [ComboBox](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/ComboBox)
+* [ComboBox](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoBox)
 * [Campo De Texto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoDeTexto)
 * [Salto de Linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
 * [Toasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Toasts)
