@@ -5,8 +5,8 @@ el objeto presenta la siguiente estructura:
 Motor(entidadActiva): {
   //Atributos
   estado: string,
-  entidadActiva: string, 
-  registrosEntAct: array, 
+  entidadActiva: string,
+  registrosEntAct: array,
 
   //Metodos
     ignition()
@@ -57,8 +57,9 @@ var peticion = {
   codigoEntidadPadre: 'se pueden agregar cualquier cantidad de atributos extra'
 }
 var cuadroCarga = {
-  nodo: DOM,
+  contenedor: DOM,
   cuadro:{
+    nombre: 'valor muy importante nunca olvidar colocarlo',
     mensaje: 'mensaje que se muestra'
   }
 }
