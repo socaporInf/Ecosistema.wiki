@@ -5,8 +5,8 @@ el objeto presenta la siguiente estructura:
 Motor(entidadActiva): {
   //Atributos
   estado: string,
-  entidadActiva: string, ---- entidad activa en el motor para ejecutar busquedas
-  registrosEntAct: array, --- arreglo con los registros de la entidad activa Nota: trabajar Paginacion
+  entidadActiva: string, 
+  registrosEntAct: array, 
 
   //Metodos
     ignition()
