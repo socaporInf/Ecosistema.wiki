@@ -17,7 +17,8 @@ Motor(entidadActiva): {
 }
 ```
 ## Atributos:
-###estado: string,
+###estado:
+**String** con el estado actual del objeto.
 ###entidadActiva:
 **String** con la entidad activa por defecto para el motor para ejecutar busquedas.
 ###registrosEntAct:
