@@ -11,8 +11,8 @@ campodetexto(info): {
     construir()
     captarValor()
     captarNombre()
-    captarTipo() 
-    captarRequerido() 
+    captarTipo()
+    captarRequerido()
 }
 ```
 ##Atributos
@@ -29,7 +29,7 @@ metodo encargado de construir la interfaz del objeto
 retorna el valor actual del campo
 ###captarNombre()
 retorna el nombre o name del campo
-###captarTipo() 
+###captarTipo()
 retorna el tipo de **campoDeTexto** del objeto, ya sea ```input[type='text']```, `input[type='password']` o `textarea`
 ###captarRequerido()
 retorna si el campo es requerido o no en el formulario. esta función facilita mucho la validación de los formularios con estos campos.
@@ -42,6 +42,7 @@ el objeto constructor de este campo posee la siguiente estructura:
   nombre:'name del campo',
   tipo:'simple',
   eslabon:'simple',
+  max: 10,
   usaToolTip:true
 }
 ```
@@ -53,16 +54,16 @@ texto que se muestra en la interfaz de usuario
 name del campo, el cual es usado en la clase para guardar los datos del campo dentro de la base de datos.
 si este parametro no es colocado, la informacio llenada no saldra del cliente.
 ###tipo
-tiene 3 valores: 
-* simple: para que use un input[type='text']; 
-* area: es un campo ligeramente mas alto, un textarea; 
+tiene 3 valores:
+* simple: para que use un input[type='text'];
+* area: es un campo ligeramente mas alto, un textarea;
 * password: campo para contraseñas, un input[type='password']
-
 ###eslabon
 es el ancho que ocupa el campo en el formulario.
 este posee 2 valores:
 * simple: ocupa una tercera parte del ancho del formulario
 * area: ocupa todo el ancho del formulario
-
+###max
+valor numerico de la maxima cantidad de caracteres que admite el campo
 ###usaToolTip
-booleano que si esta en `true` muestra el tooltip y en caso contrario no lo muestra 
+booleano que si esta en `true` muestra el tooltip y en caso contrario no lo muestra
