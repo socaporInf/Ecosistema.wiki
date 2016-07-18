@@ -20,9 +20,10 @@ en este archivo se encuentran los objetos que se utilizan dentro de la interfaz 
 * [ComboBox](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/ComboBox)
 * radio
 * campo edicion
+* [Campo Identificacion](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CcampoIdentificacion)
 * [salto de linea](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/saltoDeLinea)
 
 ## motorRegistros.js:
 
-* [Motor(torque)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Motor(torque)) 
-* [Sesión](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sesión) 
+* [Motor(torque)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Motor(torque))
+* [Sesión](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sesión)
