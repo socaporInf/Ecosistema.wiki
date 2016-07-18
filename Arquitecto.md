@@ -5,23 +5,25 @@ este objeto se encarga de construir y almacenar todos los elementos que se utili
 ```javascript
 Arquitecto: {
   elementos: array,
- 
+
     configure()
-    crearVentanaModal(data) 
-    crearMensaje(mensaje) 
-    agregarVentana(ventana,contenedor) 
+    crearVentanaModal(data)
+    crearMensaje(mensaje)
+    agregarVentana(ventana,contenedor)
     buscarVentana(nombre)
     quitarVentana(nombre)
     agregarCampos(campos,contenedor)
     agregarCampo(campo,contenedor)
     asignarValores(registro,contenedor)
-    modificar(contenedor) 
-    agregarToasts(atributos) 
+    modificar(contenedor)
+    agregarToasts(atributos)
     crearCuadroDeCarga(info,contenedor)
-    iniciarCarga(info,callback) 
-    agregarCuadroCarga(cuadroCarga) 
+    iniciarCarga(info,callback)
+    agregarCuadroCarga(cuadroCarga)
     removerCuadroCarga(nombre)
-    buscarCuadroCarga(nombre) 
+    buscarCuadroCarga(nombre)
+    crearIcono(atributos)
+
 }
 ```
 ##Indice
@@ -46,7 +48,8 @@ Arquitecto: {
 * [removerCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#removercuadrocarganombre)
 * [buscarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarcuadrocarganombre)
 * [agregarConstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarconstructorobjetoconstructor)
-* [buscarconstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarconstructornombre)
+* [buscarConstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarconstructornombre)
+* [crearIcono](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearIconoatributos)
 
 ##Atributos:
 ###elementos:
@@ -61,7 +64,7 @@ aquí un ejemplo del objetos de creación:
     formulario:{
        entidad: torque.entidadActiva,
        usoConstructor: true
-    }, 
+    },
     botonera:{
        botones:['buscar','nuevo','abrir']
     }
@@ -172,12 +175,23 @@ un ejemplo de objeto creador seria el siguiente:
 ```
 **NOTA:** se utiliza cuando no se necesita pasar parametros al callback al culminar la carga
 ###agregarCuadroCarga(cuadroCarga)
-simplemente agrega el objeto **cuadroDeCarga** pasado como parametro al arreglo `elementos.cuadroCarga`, mas no lo construye en la interfaz 
+simplemente agrega el objeto **cuadroDeCarga** pasado como parametro al arreglo `elementos.cuadroCarga`, mas no lo construye en la interfaz
 ###removerCuadroCarga(nombre)
-simplemente remueve el objeto **cuadroDeCarga** pasado como parametro al arreglo `elementos.cuadroCarga`, mas no lo remueve en la interfaz 
+simplemente remueve el objeto **cuadroDeCarga** pasado como parametro al arreglo `elementos.cuadroCarga`, mas no lo remueve en la interfaz
 ###buscarCuadroCarga(nombre)
 busca y retorna un objeto **cuadroDeCarga** del arreglo `elementos.cuadroCarga` con el *nombre* pasado como paramentro
 ###agregarConstructor(objetoConstructor)
-agrega el **Objeto(objetoConstructor)** al arreglo ``this.elementos.constructores` para su utilizacion
+agrega el **Objeto(objetoConstructor)** al arreglo `this.elementos.constructores` para su utilizacion
 ###buscarConstructor(nombre)
-retorna el constructor con el nombre(nombre) pasado como parametro para su utilizacion 
+retorna el constructor con el nombre(nombre) pasado como parametro para su utilizacion
+###crearIcono(atributos)
+crea y retorna un nodo `<i></i>` con las carateristicas pasadas como atributo a la funcion. la estructura del **objetoConstructor** del icono es la siguiente:
+```javascript
+{
+  nombre:'error', //este es el nombre del icono que designara la imagen
+  tamano: 48,     //tamano en pixeles del icono
+  color: 'white', //color en nombre o hexadecimal
+  inactivo: false,//si es inactivo se torna un poco gris
+  tono: 'dark',   //puede ser dark, light o false
+}
+```
