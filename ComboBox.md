@@ -3,16 +3,19 @@ la encapsulacion del funcionamiento y la creación de un combo
 este objeto presenta la siguiente estructura:
 ```javascript
 combobox(info): {
-  data: Object, 
+  data: Object,
   estado: string,
   nodo: DOM,
 
     construir()
     agregarOpciones()  
-    agregarOpcion(opcion) 
+    agregarOpcion(opcion)
+    seleccionarOpcion(opcion)
     captarValor()
     captarNombre()
-    captarRequerido() 
+    captarRequerido()
+    habilitar()
+    deshabilitar()
 
 }
 ```
@@ -33,12 +36,18 @@ agrega la opcion pasada como parámetro a la interfaz. las opciones deben tener 
 ```javascript
 {nombre:'texto que se muestra',codigo:'valor del campo'}
 ```
+###seleccionarOpcion(opcion)
+coloca como seleccionado la opcion que se le pase como parametro con la estructura expuesta en el punto anterior
 ###captarValor()
 retorna el valor de la opcion seleccionada
 ###captarNombre()
 retorna el nombre de la opcion seleccionada
-###captarRequerido() 
+###captarRequerido()
 retorna si el campo es requerido o no en el formulario en forma de booleano
+###habilitar()
+habilita el click sobre el combo
+###deshabilitar()
+deshabilita la capa de seleccion de opciones del combo
 ##ObjetoConstructor
 el objeto constructor de este campo posee la siguiente estructura:
 ```javascript
