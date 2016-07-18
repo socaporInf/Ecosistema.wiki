@@ -7,6 +7,8 @@ el archivo javascript guarda el **Objeto** constructor usado por la librería pa
 ```javascript
 entidad = {
   nombre:'entidad',
+	modulo: 'modulo',
+	campo_nombre: 'nombre ',
   nuevo:{
     titulo: 'Entidad',
     altura: 400,
