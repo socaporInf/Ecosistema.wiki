@@ -15,6 +15,7 @@
   * [SubCapa](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/SubCapa(Menu))
     * [Elemento](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa))
 * [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
+* [Formulario](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Formulario)
 * [ComboBox](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoBox)
 * [Campo De Texto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoDeTexto)
 * [Campo Identificacion](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CcampoIdentificacion)

@@ -6,12 +6,12 @@ En este Documento estará el indice de objetos disponibles dentro de la libreria
 en este archivo se encuentran los objetos que se utilizan dentro de la interfaz de usuario los cuales son:
 
 * [Arquitecto(UI)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto)
-* [cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
-* [menu](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu)
-  * [subCapa](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/SubCapa(Menu))
-    * [elemento](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa))
-* [botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
-* formulario
+* [Cabecera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Cabecera)
+* [Menu](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Menu)
+  * [SubCapa](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/SubCapa(Menu))
+    * [Elemento](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa))
+* [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
+* [Formulario](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Formulario)
 * ventana
 * ventana modal
 * cuadro de carga
