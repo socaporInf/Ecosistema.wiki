@@ -12,10 +12,6 @@ Arquitecto: {
     agregarVentana(ventana,contenedor)
     buscarVentana(nombre)
     quitarVentana(nombre)
-    agregarCampos(campos,contenedor)
-    agregarCampo(campo,contenedor)
-    asignarValores(registro,contenedor)
-    modificar(contenedor)
     agregarToasts(atributos)
     crearCuadroDeCarga(info,contenedor)
     iniciarCarga(info,callback)
@@ -37,10 +33,6 @@ Arquitecto: {
 * [agregarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarventanaventanacontenedor)
 * [buscarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarventananombre)
 * [quitarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#quitarventananombre)
-* [agregarCampos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarCamposcamposcontenedor)
-* [agregarCampo](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcampocampocontenedor)
-* [asignarValores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#asignarvaloresregistrocontenedor)
-* [modificar](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#modificarcontenedor)
 * [agregarToasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregartoastsatributos)
 * [crearCuadroDeCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearcuadrodecargainfocontenedor)
 * [iniciarCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#iniciarcargainfocallback)
@@ -114,44 +106,6 @@ para mas información sobre el objeto ventana **[presione aqui]**
 se le pasa como parámetro un **string** con el nombre de la ventana que estamos buscando, el cual fue definido dentro del objeto creador de la ventana cuando esta fue instanciada, y esta función nos retorna dicha ventana si la consigue y el valor **false** si no la consigue.
 ###quitarVentana(nombre)
  busca y remueve tanto de la interfaz como de el arreglo de `elementos.ventanas` la ventana con el nombre pasado como parámetro.
-###agregarCampos(campos,contenedor)
-permite agregar un arreglo(campos) de valores a un nodo DOM(contenedor) con la siguiente estructura
-```javascript
-[
-    {
-        tipo : 'campoDeTexto',
-        parametros : {titulo:'Titulo',nombre:'titulo',tipo:'simple',eslabon:'simple',usaToolTip:true}
-    },{
-        tipo : 'campoDeTexto',
-        parametros : {titulo:'Color',nombre:'color',tipo:'simple',eslabon:'simple',usaToolTip:false}
-    },{
-        tipo : 'campoDeTexto',
-        parametros : {titulo:'Enlace',nombre:'enlace',tipo:'simple',eslabon:'simple',usaToolTip:false}
-    },{
-        tipo: 'comboBox',
-        parametros : {
-            nombre:'tipoComponente',
-            titulo:'Tipos de Componente',
-            eslabon : 'area',
-            opciones: [
-                {codigo:'S',nombre:'Sistemas'},
-                {codigo:'F',nombre:'Formulario'},
-                {codigo:'R',nombre:'Reporte'},
-                {codigo:'M',nombre:'Modulo'}
-            ]
-        }
-    },{
-        tipo : 'campoDeTexto',
-        parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area',eslabon:'area',usaToolTip:true}
-]
-```
-**NOTA:** son considerados campos los objetos [radio], [comboBox], [campoDeTexto], [campoEdicion] y [saltoDeLinea]
-###agregarCampo(campo,contenedor)
-presenta el mismo funcionamiento que la función anterior solo que en vez de recibir un arreglo solo recibe un objeto
-###asignarValores(registro,contenedor)
-permite asignar los valores del Objeto(registro) a los **CampoEdicion** que conformen a otro Objeto(contenedor) que los tenga guardados en un arreglo llamados campos, por ejemplo: `contenedor.campos`
-###modificar(contenedor)
-permite activar y desactivar el estado 'edicion' de los **CampoEdicion** que conformen a un Objeto(contenedor) que los tenga guardados en un arreglo llamados campos, por ejemplo: `contenedor.campos`
 ###agregarToasts(atributos)
 agrega un mensaje sencillo para mostrar solo poca información sin un titulo ni un cuerpo, sin utilizar el objeto **modalWindow**, y el objeto creador posee la siguiente estructura:
 ```javascript

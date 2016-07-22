@@ -7,30 +7,19 @@ el archivo javascript guarda el **Objeto** constructor usado por la librería pa
 ```javascript
 entidad = {
   nombre:'entidad',
-	modulo: 'modulo',
-	campo_nombre: 'nombre ',
-  nuevo:{
-    titulo: 'Entidad',
-    altura: 400,
-    campos:[
-      {
-        tipo : 'campoDeTexto',
-        parametros : {requerido:true,titulo:'Titulo',nombre:'titulo',tipo:'simple',eslabon:'simple',usaToolTip:true}
-      },{
-        tipo : 'campoDeTexto',
-        parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area',eslabon:'area',usaToolTip:true}
-      }
-    ]
-  },
-  modificar:{
-    altura: 300,
-    campos: [
-      {
-        tipo : 'campoEdicion',
-        parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area'}
-      }
-    ]
-  }
+  modulo: 'modulo',
+  campo_nombre: 'nombre ',
+  titulo: 'Entidad',
+  altura: 400,
+  campos:[
+    {
+      tipo : 'campoDeTexto',
+      parametros : {requerido:true,titulo:'Titulo',nombre:'titulo',tipo:'simple',eslabon:'simple',usaToolTip:true}
+    },{
+      tipo : 'campoDeTexto',
+      parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area',eslabon:'area',usaToolTip:true}
+    }
+  ]
 };
 ```
 
