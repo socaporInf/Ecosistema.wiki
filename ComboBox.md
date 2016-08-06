@@ -56,9 +56,17 @@ el objeto constructor de este campo posee la siguiente estructura:
   titulo:'Tipos de Componente',
   requerido: true
   eslabon : 'area',
+  //existen 2 formas de cargar las opciones  
+  //pasandolas como un arreglo en el atributo opciones
   opciones: [
-	{codigo:'S',nombre:'Sistemas'}
-  ]
+	   {codigo:'S',nombre:'Sistemas'}
+  ],
+  //o pasando la peticion que utilizara para pedirlas a la base de datos
+  peticion:{
+     modulo: "modulo al que pertenece",
+     entidad: "esta entidad",
+     operacion: "operacion a realizar"
+  }
 }
 ```
 ###nombre:

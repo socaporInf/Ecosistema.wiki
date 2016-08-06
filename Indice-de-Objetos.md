@@ -1,7 +1,7 @@
 #Ecosistema
 En este Documento estará el indice de objetos disponibles dentro de la libreria JS para construir y manipular el lado del cliente:
 
-## Constructor.js:
+## Rhino.js:
 
 en este archivo se encuentran los objetos que se utilizan dentro de la interfaz de usuario los cuales son:
 

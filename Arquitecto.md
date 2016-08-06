@@ -7,6 +7,7 @@ Arquitecto: {
   elementos: array,
 
     configure()
+    clonarObjeto()
     crearVentanaModal(data)
     crearMensaje(mensaje)
     agregarVentana(ventana,contenedor)
@@ -28,6 +29,7 @@ Arquitecto: {
 
 [**Métodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#metodos)
 * [configure](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#configure)
+* [clonarObjeto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#clonarobjetoobjeto)
 * [crearVentanaModal](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearventanamodaldata)
 * [crearMensaje](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearmensajemensaje)
 * [agregarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarventanaventanacontenedor)
@@ -62,6 +64,8 @@ aquí un ejemplo del objetos de creación:
     }
 }
 ```
+###clonarObjeto(objeto):
+esta funcion retorna un clon del objeto pasado como parametro, con la finalidad de que si modifican el objeto original no afecta al nuevo objeto, ni los cambios del nuevo afectaran al original. Recomendado cuando se vaya a utilizar un objeto **peticion** que provenga de otro, dado que la peticion original no se vea modificada por cambios en la nueva.
 ###crearVentanaModal(data)
 esta función recibe la información que contendrá la ventana modal en forma de objeto y posteriormente la construye y guarda dicha instancia de del objeto modaWindow(ventana modal) dentro de su arreglo elementos.modalWindow.
 para mas referencia sobre el objeto modalWindow y que parámetros recibe **[presione aquí]**
