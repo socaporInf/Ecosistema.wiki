@@ -12,6 +12,7 @@ este objeto encapsula la construccion e intereccion de un formulario, ya sea uni
     Metodos:
         agregarCampos(campos)
         agregarCampo(campo)
+        buscarCampo(nombre)
         asignarValores(registro)
         captarValores()
         validar()
@@ -66,6 +67,8 @@ permite agregar un arreglo(campos) de valores con la siguiente estructura
 **NOTA:** son considerados campos los objetos [radio], [comboBox], [campoDeTexto], [campoBusqueda] , [saltoDeLinea] y [campoIdentificacion]
 ### agregarCampo(campo)
 presenta el mismo funcionamiento que la función anterior solo que en vez de recibir un arreglo solo recibe un objeto
+### buscarCampo(nombre)
+retorna el campo con el nombre especificado
 ### asignarValores(registro)
 permite asignar los valores del Objeto(registro) a los **Campos** que conformen al formulario.
 ### captarValores()
@@ -131,7 +134,7 @@ var registro: {
                 formulario: UI.buscarConstructor('entidad'), //objeto constructor
                 tipo: 'modificar', //operacion a realizar,
                 //en caso de que se necesite el comportamiento basico de modificar
-                registroAct: registro, //registro activo para el formulario
+                registro: registro, //registro activo para el formulario
             }
         ]
     });

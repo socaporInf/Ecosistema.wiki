@@ -56,6 +56,7 @@ el objeto constructor de este campo posee la siguiente estructura:
   titulo:'Tipos de Componente',
   requerido: true
   eslabon : 'area',
+  sinTitulo : true,
   //existen 2 formas de cargar las opciones  
   //pasandolas como un arreglo en el atributo opciones
   opciones: [
@@ -80,6 +81,7 @@ es el ancho que ocupa el campo en el formulario.
 este posee 2 valores:
 * simple: ocupa una tercera parte del ancho del formulario
 * area: ocupa todo el ancho del formulario
-
+### sinTitulo:
+es un valor **booleano** para verificar si mostrar el titulo como primera opcion o no
 ###opciones:
 arreglo que guarda las opciones que se crearan al construir el objeto, las opciones deben poseer la estructura expuesta en el punto [agregarOpcion(opcion)](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/ComboBox#agregaropcionopcion)
