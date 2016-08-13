@@ -11,8 +11,9 @@ en este archivo se encuentran los objetos que se utilizan dentro de la interfaz 
   * [SubCapa](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/SubCapa(Menu))
     * [Elemento](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Elemento(SubCapa))
 * [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
+* [Ventana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Ventana)
+  * [Sector](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sector)
 * [Formulario](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Formulario)
-* ventana
 * ventana modal
 * cuadro de carga
 * [Toasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Toasts)
