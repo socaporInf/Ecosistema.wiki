@@ -30,6 +30,7 @@ Arquitecto: {
 * [elementos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#elementos)
 
 [**Métodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#metodos)
+* Metodo General
   * [configure](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#configure)
 * Manejo de objetos
   * [clonarObjeto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#clonarobjetoobjeto)
