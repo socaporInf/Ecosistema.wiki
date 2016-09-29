@@ -11,6 +11,8 @@ Arquitecto: {
     juntarObjetos(obj1,obj2)
     crearVentanaModal(data)
     crearMensaje(mensaje)
+    crearVerificacion(mensaje,funcion)
+    crearVerificacionUsuario(mensaje,funcion)
     agregarVentana(ventana,contenedor)
     buscarVentana(nombre)
     quitarVentana(nombre)
