@@ -24,29 +24,39 @@ Arquitecto: {
 
 }
 ```
-##Indice
+## Indice
+
 [**Atributos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#atributos)
 * [elementos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#elementos)
 
 [**Métodos**](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#metodos)
-* [configure](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#configure)
-* [clonarObjeto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#clonarobjetoobjeto)
-* [juntarObjetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#juntarObjetosobj1obj2)
-* [crearVentanaModal](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearventanamodaldata)
-* [crearMensaje](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearmensajemensaje)
-* [agregarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarventanaventanacontenedor)
-* [buscarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarventananombre)
-* [quitarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#quitarventananombre)
-* [agregarToasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregartoastsatributos)
-* [crearCuadroDeCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearcuadrodecargainfocontenedor)
-* [iniciarCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#iniciarcargainfocallback)
-* [agregarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcuadrocargacuadrocarga)
-* [removerCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#removercuadrocarganombre)
-* [buscarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarcuadrocarganombre)
-* [agregarConstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarconstructorobjetoconstructor)
-* [buscarConstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarconstructornombre)
-* [crearIcono](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearIconoatributos)
-
+  * [configure](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#configure)
+* Manejo de objetos
+  * [clonarObjeto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#clonarobjetoobjeto)
+  * [juntarObjetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#juntarObjetosobj1obj2)
+* Manejo de fechas
+  * [voltearFecha](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#voltearfechafecha)
+* Manejo de Ventanas Modales
+  * [crearVentanaModal](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearventanamodaldata)
+  * [crearVerificacion](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearverificacionmensajefuncion)
+  * [crearVerificacionUsuario](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearverificacionusuariomensajefuncion)
+  * [crearMensaje](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearmensajemensaje)
+* Manejo de ventanas
+  * [agregarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarventanaventanacontenedor)
+  * [buscarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarventananombre)
+  * [quitarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#quitarventananombre)
+* Manejo de Cuadros de carga
+  * [crearCuadroDeCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearcuadrodecargainfocontenedor)
+  * [iniciarCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#iniciarcargainfocallback)
+  * [agregarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcuadrocargacuadrocarga)
+  * [removerCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#removercuadrocarganombre)
+  * [buscarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarcuadrocarganombre)
+* Manejo de Constructores
+  * [agregarConstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarconstructorobjetoconstructor)
+  * [buscarConstructor](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#buscarconstructornombre)
+* Metodos varios
+  * [crearIcono](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearIconoatributos)
+  * [agregarToasts](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregartoastsatributos)
 ##Atributos:
 ###elementos:
 este atributo es de tipo Array o arreglo, que guarda todos los elementos de la interfaz gráfica activos de momento
