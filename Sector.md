@@ -34,9 +34,8 @@ esta funcion permite agregar un formulario al sector y coloca en el atributo ```
 el parametro que recibe de poseer la siguiebte estructura para su correcto funcionamiento:
 ```javascript
 {
-  nombre: 'form'+entidad, //puede ser lo que sea
-  formulario: UI.buscarConstructor(entidad),
+  plano: UI.buscarConstructor(entidad),
   tipo: 'operacion',// modificar o nuevo
-  registro: registro,
+  registroAct: registro,
 }
 ```
