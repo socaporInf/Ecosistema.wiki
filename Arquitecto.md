@@ -17,6 +17,7 @@ Arquitecto: {
     buscarVentana(nombre)
     quitarVentana(nombre)
     agregarToasts(atributos)
+    crearCargaDefinida(atributos)
     crearCuadroDeCarga(info,contenedor)
     iniciarCarga(info,callback)
     agregarCuadroCarga(cuadroCarga)
@@ -54,6 +55,7 @@ Arquitecto: {
   * [quitarVentana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#quitarventananombre)
 
 * Manejo de Cuadros de carga
+  * [crearCargaDefinida](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearcargadefinidainfo)
   * [crearCuadroDeCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#crearcuadrodecargainfocontenedor)
   * [iniciarCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#iniciarcargainfocallback)
   * [agregarCuadroCarga](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Arquitecto#agregarcuadrocargacuadrocarga)
@@ -149,6 +151,8 @@ se le pasa como parámetro un **string** con el nombre de la ventana que estamos
 ###crearCuadroDeCarga(info,contenedor)
 haciendo uso del objeto cuadroDeCarga esta función crea un cuadro de carga con el objeto de creación(info) pasado como parámetro en el nodo DOM(contenedor) pasado junto con el objeto de creación y la retorna para su utilización. para mas información sobre el objeto cuadroDeCarga *[presione aquí]*.
 **NOTA:** esta función se utiliza cuando se necesita pasar parámetros al callback al culminar la carga.
+###crearCargaDefinida(info)
+haciendo uso del objeto cuadroDeCarga esta función crea un cuadro de carga con el objeto de creación(info) pasado junto con el objeto de creación y la retorna para su utilización.  este cuadro estara cargando hasta que se le diga lo contrario, muy util cuando la carga es compuesta y no depende de una sola carga.
 ###iniciarCarga(info,callback)
 esta función es muy parecida a la anterior solo que en vez de recibir el nodo DOM(contenedor) como segundo parámetro, este contenedor esta dentro del objeto creador(info) y en su lugar se encuentra el callback que se ejecutara al culminar dicha carga.
 un ejemplo de objeto creador seria el siguiente:
