@@ -156,7 +156,7 @@ var registro: {
 }
 //ventanaModal
     //en la creacion de una nueva ventana
-    var ventana = UI.agregarVentana({
+    var ventana = UI.crearVentanModal({
         cabecera:{
             html: 'formulario'
         },
