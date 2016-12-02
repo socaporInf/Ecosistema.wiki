@@ -2,6 +2,7 @@
 **FrontEnd:**
   * [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Construcci%C3%B3n-de-Maestros)
   * [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)
+  * [Snippets](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Snippets)
 
 ##[Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Indice-de-objetos)
 
