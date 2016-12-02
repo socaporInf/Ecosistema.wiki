@@ -2,7 +2,7 @@
 
 aquí se encuentran todos los snippets para facilitar la construcción del código con esta libreria
 ***Nota:*** estos snippets se probaron y funcionan 100% para el IDE Atom de github 
-```javascript
+```cson
 '.source.js':
   'elementos':
     'prefix': 'elementos'
