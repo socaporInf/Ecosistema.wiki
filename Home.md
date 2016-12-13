@@ -1,7 +1,8 @@
 ##Manuales
 ###FrontEnd:
-  * [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Construcci%C3%B3n-de-Maestros)
   * [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)
+  * [Construcción de Maestros](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Construcci%C3%B3n-de-Maestros)
+    * [Maestros Avanzados I](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Maestros-Avanzados-I)
 
 ##[Indice de objetos](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Indice-de-objetos)
 ###Objetos Conexión Cliente/Servidor:
