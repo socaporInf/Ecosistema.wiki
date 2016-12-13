@@ -19,7 +19,7 @@ entidad = {
     }
   ],
   botones: [
-    modificar:{
+    consulta:{
         agregar: [
           {
             tipo:'detalle',
@@ -27,7 +27,12 @@ entidad = {
           }
         ],
         quitar:[]
+    },
+    nuevo:{
+        agregar: [],
+        quitar:['detalle']
     }
+  ]
 };
 ```
 ## nombre

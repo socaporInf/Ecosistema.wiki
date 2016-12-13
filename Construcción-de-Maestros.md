@@ -42,6 +42,8 @@ este archivo es el esqueleto del formulario, donde se construirá todo y se aña
 <!-- scripts que construyen la interfaz y su funcionamiento -->
 <script type="text/javascript" src='js/motorRegistros.js'></script>
 <script type="text/javascript" src='js/constructor.js'></script>
+<!-- scripts Objeto que encapsula todo el funcionamiento del maestro-->
+<script type="text/javascript" src='../../lib/Rhino/plugins/O_Maestro.js'></script>
 <!-- script con el constructor del formulario-->
 <script type="text/javascript" src='js/entidad.js'></script>
 
@@ -57,12 +59,11 @@ este archivo es el esqueleto del formulario, donde se construirá todo y se aña
 	var UI = new Arquitecto(); //el objeto con el cual se interactua con la interfaz de usuario
 	UI.agregarConstructor(entidad); //el nombre de la variable que guarda el objetoConstructor en el entidad.js
 	UI.configure({
-		formulario:{
-			entidad: torque.entidadActiva,
-			usoConstructor: true
+		maestro:{
+			entidad: torque.entidadActiva
 		},
 		botonera:{
-			botones:['buscar','nuevo','abrir']
+			botones:['nuevo','abrir']
 		}
 	});
 
@@ -101,12 +102,17 @@ Continuamos agregando la librería y todas las dependencias necesarias para el a
 ```
 El archivo `motorRegistros.js` guarda todo el funcionamiento de la conexión entre el cliente y el servidor y el archivo `constructor.js` es donde esta la librería de la interfaz.
 
-Avanzando con el maestro y luego de tener la libreria agregada, pasamos a incluir el **Objeto Constructor** creado anteriormente a la vista.
+```HTML
+<!-- scripts Objeto que encapsula todo el funcionamiento del maestro-->
+<script type="text/javascript" src='../../lib/Rhino/plugins/O_Maestro.js'></script>
+```
+Luego se agrega el plugin ```plugins/O_Maestro.js``` que se encargara de la construccion y funcionamiento del maestro
+
+Avanzando con el maestro y luego de tener la libreria y el plugin agregados, pasamos a incluir el **Objeto Constructor** creado anteriormente a la vista.
 ```HTML
 <!-- script con el constructor del formulario-->
 <script type="text/javascript" src='js/entidad.js'></script>
 ```
-
 Ya con esto culminado estamos listo para la Inicializacion del maestro, es decir listo para darle las primeras ordenes a la librería.
 Las primeras 2 ordenes es la instanciasion de los Objetos **sesion** y **torque**. El objeto **Sesion** se encarga de todos los metodos correspondientes a la sesion de usuario, es decir de parte de la seguridad del sistema y el objeto **torque** es que se utiliza cuando se va a realizar cualquier comunicacion entre **Cliente** y **Servidor**.
 ```javascript
@@ -121,19 +127,20 @@ Llego el momento de Inicializar la interfaz, luego de culminado este paso la int
 los pasos a realizar son 3:
 
 1- instancio el objeto arquitecto en la variable UI
+
 2- agrego el constructor creado en el archivo **javascript**
+
 3- lo configuro pasandole los valores predeterminados de construccion
 ```javascript
 //Inicialiazion de UI(Interfaz De Usuario)
 var UI = new Arquitecto(); //el objeto con el cual se interactua con la interfaz de usuario
 UI.agregarConstructor(entidad); //el nombre de la variable que guarda el objetoConstructor en el entidad.js
 UI.configure({
-	formulario:{
-		entidad: torque.entidadActiva,
-		usoConstructor: true
+	maestro:{
+		entidad: torque.entidadActiva
 	},
 	botonera:{
-		botones:['buscar','nuevo','abrir']
+		botones:['nuevo','abrir']
 	}
 });
 ```
