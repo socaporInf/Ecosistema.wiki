@@ -19,6 +19,8 @@
 * [Botonera](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Botonera)
 * [Ventana](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Ventana)
   * [Sector](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Sector)
+* [Ventana Moldal](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/VentanaModal)
+  * [capa Contenido](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/capaContenido)
 * [Formulario](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Formulario)
 * [ComboBox](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/ComboBox)
 * [Campo De Texto](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/CampoDeTexto)

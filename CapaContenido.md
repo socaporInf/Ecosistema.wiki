@@ -108,14 +108,14 @@ recive como parametro un onjeto con la sigueinte estructura:
     html: 'Nuevo '+UI.buscarConstructor('campo').titulo+' Restringido para '+nodo.getAttribute('titulo')
   },
   cuerpo:{
-    formulario: constructor ,
+    formulario: objConstructor,
     tipo: 'nuevo'
   },
   pie:{
-    html: '<section modalButtons>'+
+    clases:['botonera'],
+    html:
           '<button type="button" class="icon-guardar-indigo-32"> </button>'+
-          '<button type="button" class="icon-cerrar-rojo-32"> </button>'+
-        '</section>'
+          '<button type="button" class="icon-cerrar-rojo-32"> </button>'
   }
 }
 ```
