@@ -167,12 +167,11 @@ var registro: {
             registroAct: registro, //registro activo para el formulario
         },
         pie:{
-            html:   '<section modalButtons>'+
+            clases:['botonera'],
+            html:   
             '<button type="button" class="icon icon-guardar-indigo-32"> </button>'+
-            '<button type="button" class="icon icon-cerrar-rojo-32"> </button>'+
-            '</section>'
+            '<button type="button" class="icon icon-cerrar-rojo-32"> </button>'
         }
     });
-    /
 ```
 como se puede observar el funcionamiento es muy parecido. algo que hay que tomar en cuenta es que el objeto formulario no posee un titulo, este se debe añadir de otras maneras como se observan en los ejemplos.
