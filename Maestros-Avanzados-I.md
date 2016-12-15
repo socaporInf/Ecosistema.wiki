@@ -124,14 +124,14 @@ El acercamiento a este caso es poco diferente, dado que utilizaremos el objeto *
 ```
 tomando el constructor anterior como ejemplo( para mas informacion sobre constructores suguiero revisar el apartado de [Uso de Constructores](https://github.com/vleon-socaportuguesa/Ecosistema/wiki/Uso-de-constructores)) le añadiremos el codigo correspondiente para que soporte otros botones dentro del flujo normal del maestro(nuevo,consulta,modificar), y como hacemos esto, se coloca otra propiedad llamada **botones** la cual es un arreglo con los eventos dentro del flujo antes mencionados:
 ```javascript
-botones: [
+botones: {
   consulta:{
       //codigo
   },
   nuevo:{
       //codigo
   }
-]
+}
 ```
 A su vez cada uno de los eventos es un objeto con 2 propiedades:
 
@@ -188,7 +188,7 @@ ya con esto estariamos listos y el constructor quedaria de la siguiente manera:
 			}
 		}
 	],
-	botones: [
+	botones: {
     consulta:{
         agregar: [
           {
@@ -202,6 +202,6 @@ ya con esto estariamos listos y el constructor quedaria de la siguiente manera:
         agregar: [],
         quitar:['detalle']
     }
-  ]
+  }
 };
 ```

@@ -18,7 +18,7 @@ entidad = {
       parametros : {titulo:'Descripcion',nombre:'descripcion',tipo:'area',eslabon:'area',usaToolTip:true}
     }
   ],
-  botones: [
+  botones: {
     consulta:{
         agregar: [
           {
@@ -32,7 +32,7 @@ entidad = {
         agregar: [],
         quitar:['detalle']
     }
-  ]
+  }
 };
 ```
 ## nombre
@@ -65,7 +65,7 @@ un ejemplo de *Objeto constructor* de campos es el siguiente:
 ## botones:
 un arreglo que contiene los  **Objeto Constructor** de los **Boton** y en que operaciones en cual seran usardos dichos botones mateniendo la sigueinte estructura:
 ```javascript
-  botones: [
+  botones: {
     "operacion1":{
       quitar:[
         //botones a quitar de la interfaz en dicha operacion
@@ -82,7 +82,7 @@ un arreglo que contiene los  **Objeto Constructor** de los **Boton** y en que op
         //botones a agregar en dicha operacion
       ]
     }
-  ]
+  }
 ```
 Un ejemplo basico de un objeto constructor para objetos seria el siguiente:
 ```javascript
