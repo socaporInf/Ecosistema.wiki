@@ -3,9 +3,9 @@ En la guia [Construcción de Maestros](https://github.com/vleon-socaportuguesa/E
 
 1. Se necesita que la lista del maestro muestre mas de un campo dentrode la interfaz.
 
-* se necesita que los botones basicos realicen otras funciones aparte de lo que ya hacen, como una validacion antes de agregar un elemento **nuevo**, o cuando se vaya a **modificar** que no se habiliten todos los campos.
+2. se necesita que los botones basicos realicen otras funciones aparte de lo que ya hacen, como una validacion antes de agregar un elemento **nuevo**, o cuando se vaya a **modificar** que no se habiliten todos los campos.
 
-* Agregar mas botones dentro de la botonera para mas funcionabilidades dentro del maestro en momentos especificos del flujo del maestro, es decir que cuando se vaya a **modificar** me aparesca otro boton aparte del **guardar**, o cuando **consulto** un elemento se me muestren las operaciones que puedo realizar sobre el aparte de **modificar** o **eliminar**.
+2. Agregar mas botones dentro de la botonera para mas funcionabilidades dentro del maestro en momentos especificos del flujo del maestro, es decir que cuando se vaya a **modificar** me aparesca otro boton aparte del **guardar**, o cuando **consulto** un elemento se me muestren las operaciones que puedo realizar sobre el aparte de **modificar** o **eliminar**.
 
 ## Primer Caso
 
